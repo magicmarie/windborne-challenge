@@ -1,0 +1,64 @@
+.mapContainer {
+  height: 100vh;
+  width: 100%;
+  position: relative; /* ensure absolute children like infoPanel work */
+}
+
+.relativeContainer {
+  position: relative;
+}
+
+.legend {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  font-size: 12px;
+  z-index: 1000;
+}
+
+.legend h4 {
+  margin: 0 0 4px 0;
+  font-size: 14px;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2px;
+  cursor: pointer; /* interactive */
+}
+
+.legendColor {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid white;
+  display: inline-block;
+  margin-right: 8px;
+  background-color: var(--legend-color, #1f77b4);
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+}
+
+/* Balloon info panel floating above the map */
+.infoPanel {
+  position: absolute;
+  top: 10px;
+  right: 150px;
+  transform: translateX(-50%);
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  font-size: 14px;
+  z-index: 1000;
+  max-width: 80%;
+}
